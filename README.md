@@ -158,15 +158,14 @@ Future research could incorporate finer-resolution land-use data, stream quality
 
 ## Project Documentation
 
-- [Full Research Report](report/Final_Report.pdf)
-- [Research Presentation](report/Final_Presentation.pdf)
-
+- [Full Research Report]
+- [Research Presentation]
 ## Data References
 
 - [GBIF Occurrence Download](https://doi.org/10.15468/dl.xmm762)
 - [WorldClim Historical Climate Data](https://www.worldclim.org/data/worldclim21.html)
 - [WorldClim Future Climate Projections](https://www.worldclim.org/data/cmip6/cmip6climate.html)
-- [Gao & Pesaresi (2021) — Global 1-km Urban Land Projections](https://doi.org/10.7927/1Z4R-EZ63)
+- [Gao & Pesaresi (2021) — Global 1-km Urban Land Projections]([https://doi.org/10.7927/1Z4R-EZ63](https://data.nasa.gov/dataset/global-1-km-downscaled-urban-land-extent-projection-and-base-year-grids-by-ssp-scenar-2000))
 
 ## Author
 
