@@ -158,7 +158,7 @@ Future research could incorporate finer-resolution land-use data, stream quality
 
 ## Project Documentation
 
-- [Full Research Report]
+- [Full Research Report](https://github.com/MattAnderson426/Northern-Dusky-Salamander-Habitat-Suitability/blob/main/report/GIS%20Final.pdf).
 - [Research Presentation](https://github.com/MattAnderson426/Northern-Dusky-Salamander-Habitat-Suitability/blob/main/report/GIS%20Final%20Presentation.pdf).
 ## Data References
 
