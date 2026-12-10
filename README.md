@@ -80,7 +80,7 @@ Projected suitability changes were compared across 1,493 unique occurrence cells
 
 ### Habitat Suitability Projections
 
-![Habitat Suitability Maps](figures/Multipanel_Map.png)
+![Habitat Suitability Maps]
 
 Climate change was projected to cause widespread decreases in habitat suitability throughout the central and southern Appalachian Mountains, with increases farther north.
 
@@ -100,13 +100,13 @@ The MaxEnt model achieved training and testing AUC values of 0.838.
 
 ### Overall Projected Suitability Changes
 
-![Overall Suitability Changes](figures/Overall_Suitability_Changes.png)
+![Overall Suitability Changes]
 
 Across approximately 3.93 million valid raster cells, climate change produced substantially greater suitability changes than urbanization.
 
 ### Vulnerability of Currently Suitable Habitat
 
-![Substantial Suitability Loss](figures/Substantial_Suitability_Loss.png)
+![Substantial Suitability Loss]
 
 | Spatial subset | Climate-only loss | Urbanization-only loss | Combined loss |
 |---|---:|---:|---:|
